@@ -43,7 +43,7 @@
     "gh-pages": "^6.3.0",
     "jsdom": "^30.1.1",
     "vite": "^8.4.6",
-    "vitest": "5.0.3"
+    "vitest": "5.1.2"
   },
   "author": {
     "name": "rajivranjanmars",
